@@ -1,9 +1,22 @@
 # Business Analytics Portfolio
-### SQL · Business reporting · BI dashboard design
+### SQL · Power BI · Business reporting
 
-An independent, AI-assisted analytics practice portfolio built on realistic **synthetic data**, not employer records. It demonstrates a commercial performance and an education admissions reporting workflow, from relational datasets and SQL querying to executive dashboard design.
+An independent, AI-assisted analytics practice portfolio built on realistic **synthetic data**, not employer records. It demonstrates a commercial performance and an education admissions reporting workflow, from relational datasets and SQL querying to a native Power BI report.
 
-![Sales performance overview](commercial_summary.png)
+## Power BI dashboard — verified in Power BI Desktop
+
+Download [the editable Power BI project](BusinessPulse_PowerBI_Project.zip), extract the entire folder, and open `BusinessPulse.pbip` in Power BI Desktop. The model contains embedded synthetic data, 11 model tables, 10 relationships and 29 DAX measures. The three pages below were opened in Power BI Desktop, filtered to 2025, and checked against independently calculated SQL totals. The screenshots are genuine report captures (not mockups).
+
+### Commercial performance
+![Power BI commercial performance](powerbi_commercial.webp)
+
+### Fulfillment and order exceptions
+![Power BI fulfillment and order exceptions](powerbi_fulfillment.webp)
+
+### Admissions and fee collections
+![Power BI admissions and fee collections](powerbi_admissions.webp)
+
+This editable PBIP project is shared as a ZIP, not a PBIX export. You can save it as a PBIX from Power BI Desktop. The archive includes an earlier offline validation report and separately labeled design previews; the screenshots above document the later Desktop check.
 
 ## Business questions
 
@@ -25,7 +38,7 @@ Open `dashboard.html` in a browser for the **working interactive commercial and 
 
 To run the SQL independently, open `analytics.sqlite` in DB Browser for SQLite, DBeaver, or SQLite CLI and execute individual queries in `sales_analysis.sql` and `admissions_analysis.sql`. Query results are saved in `query_results.json` and can be reproduced by the build script.
 
-The [Power BI build kit](power_bi_build_guide.md) includes import instructions, dimensional modeling, DAX measures, layout, and reconciliation targets. It is a **rebuild guide**, not a native Power BI report. The included dashboard is standalone HTML; the design can be reproduced in Power BI Desktop and validated there.
+The native Power BI project is available above. The standalone HTML dashboard and SQL case studies offer alternative ways to explore and reproduce these same synthetic business results.
 
 ## Data model
 
@@ -58,9 +71,10 @@ Orders join Customers and Products by foreign key. Sales are aggregated to month
 - `test_dashboard.js`: filter and calculation smoke test.
 - `commercial_summary.png`, `admissions_summary.png`: static, independently rendered result summaries (not Power BI screenshots).
 - `render_summaries.py`: optional Matplotlib summary-chart generator.
-- `power_bi_build_guide.md`: instructions and reconciliation for Power BI Desktop.
+- `BusinessPulse_PowerBI_Project.zip`: native Power BI project with embedded sample data, model, DAX and report definitions.
+- `powerbi_commercial.webp`, `powerbi_fulfillment.webp`, `powerbi_admissions.webp`: genuine Power BI Desktop screenshots.
 - `interview_notes.md`: business logic, SQL concepts and validation exercises.
 
 ## Limitations
 
-This is not a real employer engagement. No business changes or realized growth are claimed. Sales data is one row per order rather than a full transaction-line/inventory model. Admissions collections are snapshot totals attributed to lead cohorts, not dated cash transactions. All amounts and channels are generated, so findings are illustrative. The SQL queries were run and database integrity was checked; HTML calculation and filtering smoke tests were run, but browser-rendered interaction/visual verification was unavailable in the build environment. Power BI Desktop was not available to execute the DAX. 
+This is not a real employer engagement. No business changes or realized growth are claimed. Sales data is one row per order rather than a full transaction-line/inventory model. Admissions collections are snapshot totals attributed to lead cohorts, not dated cash transactions. All amounts and channels are generated, so findings are illustrative. The SQL queries were run and database integrity was checked; HTML calculation and filtering smoke tests were run, but browser-rendered interaction/visual verification was unavailable in the build environment. The user opened the Power BI project in Power BI Desktop and confirmed the three report pages with 2025 selected; the displayed KPI totals match the independent reconciliation. Full testing of every filter combination and DAX measure was not performed. 
