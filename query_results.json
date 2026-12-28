@@ -1,0 +1,1730 @@
+{
+  "sales": {
+    "01_yearly_performance": [
+      {
+        "year": "2024",
+        "orders": 2297,
+        "delivered_orders": 2016,
+        "revenue": 19238836.51,
+        "gross_profit": 7831689.45,
+        "margin_pct": 40.71,
+        "on_time_pct": 68.06
+      },
+      {
+        "year": "2025",
+        "orders": 2668,
+        "delivered_orders": 2343,
+        "revenue": 22342947.08,
+        "gross_profit": 9110504.02,
+        "margin_pct": 40.78,
+        "on_time_pct": 70.64
+      }
+    ],
+    "02_monthly_target_and_yoy": [
+      {
+        "month": "2024-01",
+        "region": "East",
+        "revenue": 271148.82,
+        "target": 285000.0,
+        "variance": -13851.18,
+        "achievement_pct": 95.14,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-01",
+        "region": "North",
+        "revenue": 425420.66,
+        "target": 320000.0,
+        "variance": 105420.66,
+        "achievement_pct": 132.94,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-01",
+        "region": "South",
+        "revenue": 374897.45,
+        "target": 385000.0,
+        "variance": -10102.55,
+        "achievement_pct": 97.38,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-01",
+        "region": "West",
+        "revenue": 407832.2,
+        "target": 340000.0,
+        "variance": 67832.2,
+        "achievement_pct": 119.95,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-02",
+        "region": "East",
+        "revenue": 304219.9,
+        "target": 285000.0,
+        "variance": 19219.9,
+        "achievement_pct": 106.74,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-02",
+        "region": "North",
+        "revenue": 551114.4,
+        "target": 320000.0,
+        "variance": 231114.4,
+        "achievement_pct": 172.22,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-02",
+        "region": "South",
+        "revenue": 406873.09,
+        "target": 385000.0,
+        "variance": 21873.09,
+        "achievement_pct": 105.68,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-02",
+        "region": "West",
+        "revenue": 445747.72,
+        "target": 340000.0,
+        "variance": 105747.72,
+        "achievement_pct": 131.1,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-03",
+        "region": "East",
+        "revenue": 476338.79,
+        "target": 296400.0,
+        "variance": 179938.79,
+        "achievement_pct": 160.71,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-03",
+        "region": "North",
+        "revenue": 442995.85,
+        "target": 332800.0,
+        "variance": 110195.85,
+        "achievement_pct": 133.11,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-03",
+        "region": "South",
+        "revenue": 285236.29,
+        "target": 400400.0,
+        "variance": -115163.71,
+        "achievement_pct": 71.24,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-03",
+        "region": "West",
+        "revenue": 387034.58,
+        "target": 353600.0,
+        "variance": 33434.58,
+        "achievement_pct": 109.46,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-04",
+        "region": "East",
+        "revenue": 439491.04,
+        "target": 285000.0,
+        "variance": 154491.04,
+        "achievement_pct": 154.21,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-04",
+        "region": "North",
+        "revenue": 452080.01,
+        "target": 320000.0,
+        "variance": 132080.01,
+        "achievement_pct": 141.28,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-04",
+        "region": "South",
+        "revenue": 379800.7,
+        "target": 385000.0,
+        "variance": -5199.3,
+        "achievement_pct": 98.65,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-04",
+        "region": "West",
+        "revenue": 541231.51,
+        "target": 340000.0,
+        "variance": 201231.51,
+        "achievement_pct": 159.19,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-05",
+        "region": "East",
+        "revenue": 306907.69,
+        "target": 285000.0,
+        "variance": 21907.69,
+        "achievement_pct": 107.69,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-05",
+        "region": "North",
+        "revenue": 387674.48,
+        "target": 320000.0,
+        "variance": 67674.48,
+        "achievement_pct": 121.15,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-05",
+        "region": "South",
+        "revenue": 565600.64,
+        "target": 385000.0,
+        "variance": 180600.64,
+        "achievement_pct": 146.91,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-05",
+        "region": "West",
+        "revenue": 271732.4,
+        "target": 340000.0,
+        "variance": -68267.6,
+        "achievement_pct": 79.92,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-06",
+        "region": "East",
+        "revenue": 445889.08,
+        "target": 296400.0,
+        "variance": 149489.08,
+        "achievement_pct": 150.43,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-06",
+        "region": "North",
+        "revenue": 370342.72,
+        "target": 332800.0,
+        "variance": 37542.72,
+        "achievement_pct": 111.28,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-06",
+        "region": "South",
+        "revenue": 344816.81,
+        "target": 400400.0,
+        "variance": -55583.19,
+        "achievement_pct": 86.12,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-06",
+        "region": "West",
+        "revenue": 255410.45,
+        "target": 353600.0,
+        "variance": -98189.55,
+        "achievement_pct": 72.23,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-07",
+        "region": "East",
+        "revenue": 347064.58,
+        "target": 285000.0,
+        "variance": 62064.58,
+        "achievement_pct": 121.78,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-07",
+        "region": "North",
+        "revenue": 224908.36,
+        "target": 320000.0,
+        "variance": -95091.64,
+        "achievement_pct": 70.28,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-07",
+        "region": "South",
+        "revenue": 524404.39,
+        "target": 385000.0,
+        "variance": 139404.39,
+        "achievement_pct": 136.21,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-07",
+        "region": "West",
+        "revenue": 241290.96,
+        "target": 340000.0,
+        "variance": -98709.04,
+        "achievement_pct": 70.97,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-08",
+        "region": "East",
+        "revenue": 418947.81,
+        "target": 285000.0,
+        "variance": 133947.81,
+        "achievement_pct": 147.0,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-08",
+        "region": "North",
+        "revenue": 564276.26,
+        "target": 320000.0,
+        "variance": 244276.26,
+        "achievement_pct": 176.34,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-08",
+        "region": "South",
+        "revenue": 422193.67,
+        "target": 385000.0,
+        "variance": 37193.67,
+        "achievement_pct": 109.66,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-08",
+        "region": "West",
+        "revenue": 285546.09,
+        "target": 340000.0,
+        "variance": -54453.91,
+        "achievement_pct": 83.98,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-09",
+        "region": "East",
+        "revenue": 265875.49,
+        "target": 296400.0,
+        "variance": -30524.51,
+        "achievement_pct": 89.7,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-09",
+        "region": "North",
+        "revenue": 569884.5,
+        "target": 332800.0,
+        "variance": 237084.5,
+        "achievement_pct": 171.24,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-09",
+        "region": "South",
+        "revenue": 345575.25,
+        "target": 400400.0,
+        "variance": -54824.75,
+        "achievement_pct": 86.31,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-09",
+        "region": "West",
+        "revenue": 307802.02,
+        "target": 353600.0,
+        "variance": -45797.98,
+        "achievement_pct": 87.05,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-10",
+        "region": "East",
+        "revenue": 432816.55,
+        "target": 285000.0,
+        "variance": 147816.55,
+        "achievement_pct": 151.87,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-10",
+        "region": "North",
+        "revenue": 285146.86,
+        "target": 320000.0,
+        "variance": -34853.14,
+        "achievement_pct": 89.11,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-10",
+        "region": "South",
+        "revenue": 418378.17,
+        "target": 385000.0,
+        "variance": 33378.17,
+        "achievement_pct": 108.67,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-10",
+        "region": "West",
+        "revenue": 490705.95,
+        "target": 340000.0,
+        "variance": 150705.95,
+        "achievement_pct": 144.33,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-11",
+        "region": "East",
+        "revenue": 252543.99,
+        "target": 285000.0,
+        "variance": -32456.01,
+        "achievement_pct": 88.61,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-11",
+        "region": "North",
+        "revenue": 514209.14,
+        "target": 320000.0,
+        "variance": 194209.14,
+        "achievement_pct": 160.69,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-11",
+        "region": "South",
+        "revenue": 558221.88,
+        "target": 385000.0,
+        "variance": 173221.88,
+        "achievement_pct": 144.99,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-11",
+        "region": "West",
+        "revenue": 307762.19,
+        "target": 340000.0,
+        "variance": -32237.81,
+        "achievement_pct": 90.52,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-12",
+        "region": "East",
+        "revenue": 578553.53,
+        "target": 296400.0,
+        "variance": 282153.53,
+        "achievement_pct": 195.19,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-12",
+        "region": "North",
+        "revenue": 429175.93,
+        "target": 332800.0,
+        "variance": 96375.93,
+        "achievement_pct": 128.96,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-12",
+        "region": "South",
+        "revenue": 630533.74,
+        "target": 400400.0,
+        "variance": 230133.74,
+        "achievement_pct": 157.48,
+        "yoy_pct": null
+      },
+      {
+        "month": "2024-12",
+        "region": "West",
+        "revenue": 283181.92,
+        "target": 353600.0,
+        "variance": -70418.08,
+        "achievement_pct": 80.09,
+        "yoy_pct": null
+      },
+      {
+        "month": "2025-01",
+        "region": "East",
+        "revenue": 720389.81,
+        "target": 313500.0,
+        "variance": 406889.81,
+        "achievement_pct": 229.79,
+        "yoy_pct": 165.68
+      },
+      {
+        "month": "2025-01",
+        "region": "North",
+        "revenue": 528505.88,
+        "target": 352000.0,
+        "variance": 176505.88,
+        "achievement_pct": 150.14,
+        "yoy_pct": 24.23
+      },
+      {
+        "month": "2025-01",
+        "region": "South",
+        "revenue": 431026.41,
+        "target": 423500.0,
+        "variance": 7526.41,
+        "achievement_pct": 101.78,
+        "yoy_pct": 14.97
+      },
+      {
+        "month": "2025-01",
+        "region": "West",
+        "revenue": 468463.57,
+        "target": 374000.0,
+        "variance": 94463.57,
+        "achievement_pct": 125.26,
+        "yoy_pct": 14.87
+      },
+      {
+        "month": "2025-02",
+        "region": "East",
+        "revenue": 439232.6,
+        "target": 313500.0,
+        "variance": 125732.6,
+        "achievement_pct": 140.11,
+        "yoy_pct": 44.38
+      },
+      {
+        "month": "2025-02",
+        "region": "North",
+        "revenue": 445189.24,
+        "target": 352000.0,
+        "variance": 93189.24,
+        "achievement_pct": 126.47,
+        "yoy_pct": -19.22
+      },
+      {
+        "month": "2025-02",
+        "region": "South",
+        "revenue": 302682.62,
+        "target": 423500.0,
+        "variance": -120817.38,
+        "achievement_pct": 71.47,
+        "yoy_pct": -25.61
+      },
+      {
+        "month": "2025-02",
+        "region": "West",
+        "revenue": 499321.75,
+        "target": 374000.0,
+        "variance": 125321.75,
+        "achievement_pct": 133.51,
+        "yoy_pct": 12.02
+      },
+      {
+        "month": "2025-03",
+        "region": "East",
+        "revenue": 490808.8,
+        "target": 326040.0,
+        "variance": 164768.8,
+        "achievement_pct": 150.54,
+        "yoy_pct": 3.04
+      },
+      {
+        "month": "2025-03",
+        "region": "North",
+        "revenue": 549386.56,
+        "target": 366080.0,
+        "variance": 183306.56,
+        "achievement_pct": 150.07,
+        "yoy_pct": 24.02
+      },
+      {
+        "month": "2025-03",
+        "region": "South",
+        "revenue": 516703.55,
+        "target": 440440.0,
+        "variance": 76263.55,
+        "achievement_pct": 117.32,
+        "yoy_pct": 81.15
+      },
+      {
+        "month": "2025-03",
+        "region": "West",
+        "revenue": 332994.6,
+        "target": 388960.0,
+        "variance": -55965.4,
+        "achievement_pct": 85.61,
+        "yoy_pct": -13.96
+      },
+      {
+        "month": "2025-04",
+        "region": "East",
+        "revenue": 611266.68,
+        "target": 313500.0,
+        "variance": 297766.68,
+        "achievement_pct": 194.98,
+        "yoy_pct": 39.09
+      },
+      {
+        "month": "2025-04",
+        "region": "North",
+        "revenue": 444003.98,
+        "target": 352000.0,
+        "variance": 92003.98,
+        "achievement_pct": 126.14,
+        "yoy_pct": -1.79
+      },
+      {
+        "month": "2025-04",
+        "region": "South",
+        "revenue": 499225.0,
+        "target": 423500.0,
+        "variance": 75725.0,
+        "achievement_pct": 117.88,
+        "yoy_pct": 31.44
+      },
+      {
+        "month": "2025-04",
+        "region": "West",
+        "revenue": 556869.73,
+        "target": 374000.0,
+        "variance": 182869.73,
+        "achievement_pct": 148.9,
+        "yoy_pct": 2.89
+      },
+      {
+        "month": "2025-05",
+        "region": "East",
+        "revenue": 547793.42,
+        "target": 313500.0,
+        "variance": 234293.42,
+        "achievement_pct": 174.73,
+        "yoy_pct": 78.49
+      },
+      {
+        "month": "2025-05",
+        "region": "North",
+        "revenue": 522020.35,
+        "target": 352000.0,
+        "variance": 170020.35,
+        "achievement_pct": 148.3,
+        "yoy_pct": 34.65
+      },
+      {
+        "month": "2025-05",
+        "region": "South",
+        "revenue": 513690.59,
+        "target": 423500.0,
+        "variance": 90190.59,
+        "achievement_pct": 121.3,
+        "yoy_pct": -9.18
+      },
+      {
+        "month": "2025-05",
+        "region": "West",
+        "revenue": 570016.58,
+        "target": 374000.0,
+        "variance": 196016.58,
+        "achievement_pct": 152.41,
+        "yoy_pct": 109.77
+      },
+      {
+        "month": "2025-06",
+        "region": "East",
+        "revenue": 475473.18,
+        "target": 326040.0,
+        "variance": 149433.18,
+        "achievement_pct": 145.83,
+        "yoy_pct": 6.63
+      },
+      {
+        "month": "2025-06",
+        "region": "North",
+        "revenue": 383524.25,
+        "target": 366080.0,
+        "variance": 17444.25,
+        "achievement_pct": 104.77,
+        "yoy_pct": 3.56
+      },
+      {
+        "month": "2025-06",
+        "region": "South",
+        "revenue": 339583.91,
+        "target": 440440.0,
+        "variance": -100856.09,
+        "achievement_pct": 77.1,
+        "yoy_pct": -1.52
+      },
+      {
+        "month": "2025-06",
+        "region": "West",
+        "revenue": 445731.37,
+        "target": 388960.0,
+        "variance": 56771.37,
+        "achievement_pct": 114.6,
+        "yoy_pct": 74.52
+      },
+      {
+        "month": "2025-07",
+        "region": "East",
+        "revenue": 277330.04,
+        "target": 313500.0,
+        "variance": -36169.96,
+        "achievement_pct": 88.46,
+        "yoy_pct": -20.09
+      },
+      {
+        "month": "2025-07",
+        "region": "North",
+        "revenue": 494780.27,
+        "target": 352000.0,
+        "variance": 142780.27,
+        "achievement_pct": 140.56,
+        "yoy_pct": 119.99
+      },
+      {
+        "month": "2025-07",
+        "region": "South",
+        "revenue": 543087.31,
+        "target": 423500.0,
+        "variance": 119587.31,
+        "achievement_pct": 128.24,
+        "yoy_pct": 3.56
+      },
+      {
+        "month": "2025-07",
+        "region": "West",
+        "revenue": 441530.73,
+        "target": 374000.0,
+        "variance": 67530.73,
+        "achievement_pct": 118.06,
+        "yoy_pct": 82.99
+      },
+      {
+        "month": "2025-08",
+        "region": "East",
+        "revenue": 422303.48,
+        "target": 313500.0,
+        "variance": 108803.48,
+        "achievement_pct": 134.71,
+        "yoy_pct": 0.8
+      },
+      {
+        "month": "2025-08",
+        "region": "North",
+        "revenue": 595980.83,
+        "target": 352000.0,
+        "variance": 243980.83,
+        "achievement_pct": 169.31,
+        "yoy_pct": 5.62
+      },
+      {
+        "month": "2025-08",
+        "region": "South",
+        "revenue": 274873.37,
+        "target": 423500.0,
+        "variance": -148626.63,
+        "achievement_pct": 64.91,
+        "yoy_pct": -34.89
+      },
+      {
+        "month": "2025-08",
+        "region": "West",
+        "revenue": 456118.1,
+        "target": 374000.0,
+        "variance": 82118.1,
+        "achievement_pct": 121.96,
+        "yoy_pct": 59.74
+      },
+      {
+        "month": "2025-09",
+        "region": "East",
+        "revenue": 355365.17,
+        "target": 326040.0,
+        "variance": 29325.17,
+        "achievement_pct": 108.99,
+        "yoy_pct": 33.66
+      },
+      {
+        "month": "2025-09",
+        "region": "North",
+        "revenue": 525555.27,
+        "target": 366080.0,
+        "variance": 159475.27,
+        "achievement_pct": 143.56,
+        "yoy_pct": -7.78
+      },
+      {
+        "month": "2025-09",
+        "region": "South",
+        "revenue": 365547.5,
+        "target": 440440.0,
+        "variance": -74892.5,
+        "achievement_pct": 83.0,
+        "yoy_pct": 5.78
+      },
+      {
+        "month": "2025-09",
+        "region": "West",
+        "revenue": 362487.36,
+        "target": 388960.0,
+        "variance": -26472.64,
+        "achievement_pct": 93.19,
+        "yoy_pct": 17.77
+      },
+      {
+        "month": "2025-10",
+        "region": "East",
+        "revenue": 550671.86,
+        "target": 313500.0,
+        "variance": 237171.86,
+        "achievement_pct": 175.65,
+        "yoy_pct": 27.23
+      },
+      {
+        "month": "2025-10",
+        "region": "North",
+        "revenue": 594751.29,
+        "target": 352000.0,
+        "variance": 242751.29,
+        "achievement_pct": 168.96,
+        "yoy_pct": 108.58
+      },
+      {
+        "month": "2025-10",
+        "region": "South",
+        "revenue": 459548.93,
+        "target": 423500.0,
+        "variance": 36048.93,
+        "achievement_pct": 108.51,
+        "yoy_pct": 9.84
+      },
+      {
+        "month": "2025-10",
+        "region": "West",
+        "revenue": 589088.24,
+        "target": 374000.0,
+        "variance": 215088.24,
+        "achievement_pct": 157.51,
+        "yoy_pct": 20.05
+      },
+      {
+        "month": "2025-11",
+        "region": "East",
+        "revenue": 656392.75,
+        "target": 313500.0,
+        "variance": 342892.75,
+        "achievement_pct": 209.38,
+        "yoy_pct": 159.91
+      },
+      {
+        "month": "2025-11",
+        "region": "North",
+        "revenue": 448240.35,
+        "target": 352000.0,
+        "variance": 96240.35,
+        "achievement_pct": 127.34,
+        "yoy_pct": -12.83
+      },
+      {
+        "month": "2025-11",
+        "region": "South",
+        "revenue": 373684.78,
+        "target": 423500.0,
+        "variance": -49815.22,
+        "achievement_pct": 88.24,
+        "yoy_pct": -33.06
+      },
+      {
+        "month": "2025-11",
+        "region": "West",
+        "revenue": 287701.07,
+        "target": 374000.0,
+        "variance": -86298.93,
+        "achievement_pct": 76.93,
+        "yoy_pct": -6.52
+      },
+      {
+        "month": "2025-12",
+        "region": "East",
+        "revenue": 423672.52,
+        "target": 326040.0,
+        "variance": 97632.52,
+        "achievement_pct": 129.94,
+        "yoy_pct": -26.77
+      },
+      {
+        "month": "2025-12",
+        "region": "North",
+        "revenue": 340729.39,
+        "target": 366080.0,
+        "variance": -25350.61,
+        "achievement_pct": 93.08,
+        "yoy_pct": -20.61
+      },
+      {
+        "month": "2025-12",
+        "region": "South",
+        "revenue": 384132.75,
+        "target": 440440.0,
+        "variance": -56307.25,
+        "achievement_pct": 87.22,
+        "yoy_pct": -39.08
+      },
+      {
+        "month": "2025-12",
+        "region": "West",
+        "revenue": 485469.29,
+        "target": 388960.0,
+        "variance": 96509.29,
+        "achievement_pct": 124.81,
+        "yoy_pct": 71.43
+      }
+    ],
+    "03_category_rank_by_region_2025": [
+      {
+        "region": "East",
+        "category": "Safety Equipment",
+        "revenue": 2032763.22,
+        "margin_pct": 44.34,
+        "revenue_rank": 1
+      },
+      {
+        "region": "East",
+        "category": "Precision Instruments",
+        "revenue": 1508864.24,
+        "margin_pct": 36.88,
+        "revenue_rank": 2
+      },
+      {
+        "region": "East",
+        "category": "Machine Components",
+        "revenue": 1458620.7,
+        "margin_pct": 38.48,
+        "revenue_rank": 3
+      },
+      {
+        "region": "East",
+        "category": "Cutting Tools",
+        "revenue": 970452.15,
+        "margin_pct": 41.95,
+        "revenue_rank": 4
+      },
+      {
+        "region": "North",
+        "category": "Safety Equipment",
+        "revenue": 1838744.29,
+        "margin_pct": 45.55,
+        "revenue_rank": 1
+      },
+      {
+        "region": "North",
+        "category": "Precision Instruments",
+        "revenue": 1661260.12,
+        "margin_pct": 37.32,
+        "revenue_rank": 2
+      },
+      {
+        "region": "North",
+        "category": "Machine Components",
+        "revenue": 1375436.97,
+        "margin_pct": 39.05,
+        "revenue_rank": 3
+      },
+      {
+        "region": "North",
+        "category": "Cutting Tools",
+        "revenue": 997226.28,
+        "margin_pct": 43.09,
+        "revenue_rank": 4
+      },
+      {
+        "region": "South",
+        "category": "Precision Instruments",
+        "revenue": 1498403.89,
+        "margin_pct": 37.99,
+        "revenue_rank": 1
+      },
+      {
+        "region": "South",
+        "category": "Safety Equipment",
+        "revenue": 1443369.74,
+        "margin_pct": 44.92,
+        "revenue_rank": 2
+      },
+      {
+        "region": "South",
+        "category": "Machine Components",
+        "revenue": 1191184.97,
+        "margin_pct": 37.75,
+        "revenue_rank": 3
+      },
+      {
+        "region": "South",
+        "category": "Cutting Tools",
+        "revenue": 870828.12,
+        "margin_pct": 43.3,
+        "revenue_rank": 4
+      },
+      {
+        "region": "West",
+        "category": "Precision Instruments",
+        "revenue": 1712279.94,
+        "margin_pct": 36.44,
+        "revenue_rank": 1
+      },
+      {
+        "region": "West",
+        "category": "Safety Equipment",
+        "revenue": 1539144.07,
+        "margin_pct": 45.32,
+        "revenue_rank": 2
+      },
+      {
+        "region": "West",
+        "category": "Machine Components",
+        "revenue": 1439567.42,
+        "margin_pct": 39.28,
+        "revenue_rank": 3
+      },
+      {
+        "region": "West",
+        "category": "Cutting Tools",
+        "revenue": 804800.96,
+        "margin_pct": 40.83,
+        "revenue_rank": 4
+      }
+    ],
+    "04_customer_repeat_and_value": [
+      {
+        "region": "East",
+        "segment": "Distributor",
+        "active_accounts": 6,
+        "repeat_accounts": 6,
+        "repeat_pct": 100.0,
+        "avg_account_revenue": 403266.67
+      },
+      {
+        "region": "East",
+        "segment": "Enterprise",
+        "active_accounts": 9,
+        "repeat_accounts": 9,
+        "repeat_pct": 100.0,
+        "avg_account_revenue": 453585.04
+      },
+      {
+        "region": "East",
+        "segment": "SME",
+        "active_accounts": 10,
+        "repeat_accounts": 10,
+        "repeat_pct": 100.0,
+        "avg_account_revenue": 400863.22
+      },
+      {
+        "region": "North",
+        "segment": "Distributor",
+        "active_accounts": 9,
+        "repeat_accounts": 9,
+        "repeat_pct": 100.0,
+        "avg_account_revenue": 471353.12
+      },
+      {
+        "region": "North",
+        "segment": "Enterprise",
+        "active_accounts": 11,
+        "repeat_accounts": 11,
+        "repeat_pct": 100.0,
+        "avg_account_revenue": 416683.58
+      },
+      {
+        "region": "North",
+        "segment": "SME",
+        "active_accounts": 5,
+        "repeat_accounts": 5,
+        "repeat_pct": 100.0,
+        "avg_account_revenue": 452839.86
+      },
+      {
+        "region": "South",
+        "segment": "Distributor",
+        "active_accounts": 7,
+        "repeat_accounts": 7,
+        "repeat_pct": 100.0,
+        "avg_account_revenue": 463624.67
+      },
+      {
+        "region": "South",
+        "segment": "Enterprise",
+        "active_accounts": 8,
+        "repeat_accounts": 8,
+        "repeat_pct": 100.0,
+        "avg_account_revenue": 408171.83
+      },
+      {
+        "region": "South",
+        "segment": "SME",
+        "active_accounts": 10,
+        "repeat_accounts": 10,
+        "repeat_pct": 100.0,
+        "avg_account_revenue": 374957.14
+      },
+      {
+        "region": "West",
+        "segment": "Distributor",
+        "active_accounts": 5,
+        "repeat_accounts": 5,
+        "repeat_pct": 100.0,
+        "avg_account_revenue": 369307.96
+      },
+      {
+        "region": "West",
+        "segment": "Enterprise",
+        "active_accounts": 14,
+        "repeat_accounts": 14,
+        "repeat_pct": 100.0,
+        "avg_account_revenue": 392712.62
+      },
+      {
+        "region": "West",
+        "segment": "SME",
+        "active_accounts": 6,
+        "repeat_accounts": 6,
+        "repeat_pct": 100.0,
+        "avg_account_revenue": 396092.33
+      }
+    ],
+    "05_delivery_exception_summary": [
+      {
+        "year": "2024",
+        "region": "East",
+        "delivered": 494,
+        "late": 158,
+        "open_orders": 45,
+        "cancellations": 23,
+        "avg_late_days": 1.97
+      },
+      {
+        "year": "2024",
+        "region": "North",
+        "delivered": 523,
+        "late": 165,
+        "open_orders": 38,
+        "cancellations": 38,
+        "avg_late_days": 1.96
+      },
+      {
+        "year": "2024",
+        "region": "South",
+        "delivered": 513,
+        "late": 181,
+        "open_orders": 47,
+        "cancellations": 23,
+        "avg_late_days": 1.98
+      },
+      {
+        "year": "2024",
+        "region": "West",
+        "delivered": 486,
+        "late": 140,
+        "open_orders": 40,
+        "cancellations": 27,
+        "avg_late_days": 1.91
+      },
+      {
+        "year": "2025",
+        "region": "East",
+        "delivered": 595,
+        "late": 185,
+        "open_orders": 52,
+        "cancellations": 33,
+        "avg_late_days": 1.95
+      },
+      {
+        "year": "2025",
+        "region": "North",
+        "delivered": 605,
+        "late": 174,
+        "open_orders": 48,
+        "cancellations": 35,
+        "avg_late_days": 1.94
+      },
+      {
+        "year": "2025",
+        "region": "South",
+        "delivered": 558,
+        "late": 149,
+        "open_orders": 50,
+        "cancellations": 32,
+        "avg_late_days": 2.07
+      },
+      {
+        "year": "2025",
+        "region": "West",
+        "delivered": 585,
+        "late": 180,
+        "open_orders": 35,
+        "cancellations": 40,
+        "avg_late_days": 1.98
+      }
+    ]
+  },
+  "education": {
+    "01_funnel_by_year": [
+      {
+        "year": "2024",
+        "leads": 3136,
+        "contacted": 2777,
+        "counselled": 2135,
+        "admitted": 923,
+        "conversion_pct": 29.43,
+        "tuition": 71330000.0,
+        "collected": 48536250.0,
+        "collection_pct": 68.04
+      },
+      {
+        "year": "2025",
+        "leads": 4092,
+        "contacted": 3612,
+        "counselled": 2786,
+        "admitted": 1159,
+        "conversion_pct": 28.32,
+        "tuition": 88915000.0,
+        "collected": 62331250.0,
+        "collection_pct": 70.1
+      }
+    ],
+    "02_channel_effectiveness_2025": [
+      {
+        "channel": "Referral",
+        "leads": 1004,
+        "admitted": 361,
+        "conversion_pct": 35.96,
+        "collected": 19300000.0,
+        "collected_per_lead": 19223.11
+      },
+      {
+        "channel": "Walk-in",
+        "leads": 853,
+        "admitted": 285,
+        "conversion_pct": 33.41,
+        "collected": 15273750.0,
+        "collected_per_lead": 17905.92
+      },
+      {
+        "channel": "Digital",
+        "leads": 1647,
+        "admitted": 395,
+        "conversion_pct": 23.98,
+        "collected": 21763750.0,
+        "collected_per_lead": 13214.18
+      },
+      {
+        "channel": "School outreach",
+        "leads": 588,
+        "admitted": 118,
+        "conversion_pct": 20.07,
+        "collected": 5993750.0,
+        "collected_per_lead": 10193.45
+      }
+    ],
+    "03_branch_course_collections": [
+      {
+        "branch": "Branch A",
+        "course": "Medical Entrance",
+        "admissions": 97,
+        "tuition": 10670000.0,
+        "collected": 7617500.0,
+        "outstanding": 3052500.0,
+        "collection_pct": 71.39,
+        "collection_rank": 1
+      },
+      {
+        "branch": "Branch A",
+        "course": "Engineering Entrance",
+        "admissions": 112,
+        "tuition": 9520000.0,
+        "collected": 6757500.0,
+        "outstanding": 2762500.0,
+        "collection_pct": 70.98,
+        "collection_rank": 2
+      },
+      {
+        "branch": "Branch A",
+        "course": "Foundation",
+        "admissions": 104,
+        "tuition": 3640000.0,
+        "collected": 2511250.0,
+        "outstanding": 1128750.0,
+        "collection_pct": 68.99,
+        "collection_rank": 3
+      },
+      {
+        "branch": "Branch B",
+        "course": "Medical Entrance",
+        "admissions": 101,
+        "tuition": 11110000.0,
+        "collected": 7755000.0,
+        "outstanding": 3355000.0,
+        "collection_pct": 69.8,
+        "collection_rank": 1
+      },
+      {
+        "branch": "Branch B",
+        "course": "Engineering Entrance",
+        "admissions": 97,
+        "tuition": 8245000.0,
+        "collected": 6141250.0,
+        "outstanding": 2103750.0,
+        "collection_pct": 74.48,
+        "collection_rank": 2
+      },
+      {
+        "branch": "Branch B",
+        "course": "Foundation",
+        "admissions": 100,
+        "tuition": 3500000.0,
+        "collected": 2327500.0,
+        "outstanding": 1172500.0,
+        "collection_pct": 66.5,
+        "collection_rank": 3
+      },
+      {
+        "branch": "Branch C",
+        "course": "Medical Entrance",
+        "admissions": 100,
+        "tuition": 11000000.0,
+        "collected": 7562500.0,
+        "outstanding": 3437500.0,
+        "collection_pct": 68.75,
+        "collection_rank": 1
+      },
+      {
+        "branch": "Branch C",
+        "course": "Engineering Entrance",
+        "admissions": 96,
+        "tuition": 8160000.0,
+        "collected": 5546250.0,
+        "outstanding": 2613750.0,
+        "collection_pct": 67.97,
+        "collection_rank": 2
+      },
+      {
+        "branch": "Branch C",
+        "course": "Foundation",
+        "admissions": 98,
+        "tuition": 3430000.0,
+        "collected": 2423750.0,
+        "outstanding": 1006250.0,
+        "collection_pct": 70.66,
+        "collection_rank": 3
+      },
+      {
+        "branch": "Branch D",
+        "course": "Medical Entrance",
+        "admissions": 84,
+        "tuition": 9240000.0,
+        "collected": 6462500.0,
+        "outstanding": 2777500.0,
+        "collection_pct": 69.94,
+        "collection_rank": 1
+      },
+      {
+        "branch": "Branch D",
+        "course": "Engineering Entrance",
+        "admissions": 89,
+        "tuition": 7565000.0,
+        "collected": 5248750.0,
+        "outstanding": 2316250.0,
+        "collection_pct": 69.38,
+        "collection_rank": 2
+      },
+      {
+        "branch": "Branch D",
+        "course": "Foundation",
+        "admissions": 81,
+        "tuition": 2835000.0,
+        "collected": 1977500.0,
+        "outstanding": 857500.0,
+        "collection_pct": 69.75,
+        "collection_rank": 3
+      }
+    ],
+    "04_cohort_trend": [
+      {
+        "month": "2024-01",
+        "leads": 258,
+        "admitted": 90,
+        "conversion_pct": 34.88,
+        "change_pp": null,
+        "rolling_3m_pct": 34.88
+      },
+      {
+        "month": "2024-02",
+        "leads": 280,
+        "admitted": 71,
+        "conversion_pct": 25.36,
+        "change_pp": -9.53,
+        "rolling_3m_pct": 30.12
+      },
+      {
+        "month": "2024-03",
+        "leads": 254,
+        "admitted": 83,
+        "conversion_pct": 32.68,
+        "change_pp": 7.32,
+        "rolling_3m_pct": 30.97
+      },
+      {
+        "month": "2024-04",
+        "leads": 248,
+        "admitted": 71,
+        "conversion_pct": 28.63,
+        "change_pp": -4.05,
+        "rolling_3m_pct": 28.89
+      },
+      {
+        "month": "2024-05",
+        "leads": 217,
+        "admitted": 63,
+        "conversion_pct": 29.03,
+        "change_pp": 0.4,
+        "rolling_3m_pct": 30.11
+      },
+      {
+        "month": "2024-06",
+        "leads": 244,
+        "admitted": 65,
+        "conversion_pct": 26.64,
+        "change_pp": -2.39,
+        "rolling_3m_pct": 28.1
+      },
+      {
+        "month": "2024-07",
+        "leads": 300,
+        "admitted": 85,
+        "conversion_pct": 28.33,
+        "change_pp": 1.69,
+        "rolling_3m_pct": 28.0
+      },
+      {
+        "month": "2024-08",
+        "leads": 263,
+        "admitted": 67,
+        "conversion_pct": 25.48,
+        "change_pp": -2.86,
+        "rolling_3m_pct": 26.82
+      },
+      {
+        "month": "2024-09",
+        "leads": 284,
+        "admitted": 81,
+        "conversion_pct": 28.52,
+        "change_pp": 3.05,
+        "rolling_3m_pct": 27.44
+      },
+      {
+        "month": "2024-10",
+        "leads": 279,
+        "admitted": 80,
+        "conversion_pct": 28.67,
+        "change_pp": 0.15,
+        "rolling_3m_pct": 27.56
+      },
+      {
+        "month": "2024-11",
+        "leads": 242,
+        "admitted": 67,
+        "conversion_pct": 27.69,
+        "change_pp": -0.99,
+        "rolling_3m_pct": 28.29
+      },
+      {
+        "month": "2024-12",
+        "leads": 267,
+        "admitted": 100,
+        "conversion_pct": 37.45,
+        "change_pp": 9.77,
+        "rolling_3m_pct": 31.27
+      },
+      {
+        "month": "2025-01",
+        "leads": 326,
+        "admitted": 84,
+        "conversion_pct": 25.77,
+        "change_pp": -11.69,
+        "rolling_3m_pct": 30.3
+      },
+      {
+        "month": "2025-02",
+        "leads": 352,
+        "admitted": 113,
+        "conversion_pct": 32.1,
+        "change_pp": 6.34,
+        "rolling_3m_pct": 31.77
+      },
+      {
+        "month": "2025-03",
+        "leads": 367,
+        "admitted": 104,
+        "conversion_pct": 28.34,
+        "change_pp": -3.76,
+        "rolling_3m_pct": 28.74
+      },
+      {
+        "month": "2025-04",
+        "leads": 325,
+        "admitted": 92,
+        "conversion_pct": 28.31,
+        "change_pp": -0.03,
+        "rolling_3m_pct": 29.58
+      },
+      {
+        "month": "2025-05",
+        "leads": 332,
+        "admitted": 87,
+        "conversion_pct": 26.2,
+        "change_pp": -2.1,
+        "rolling_3m_pct": 27.62
+      },
+      {
+        "month": "2025-06",
+        "leads": 313,
+        "admitted": 102,
+        "conversion_pct": 32.59,
+        "change_pp": 6.38,
+        "rolling_3m_pct": 29.03
+      },
+      {
+        "month": "2025-07",
+        "leads": 329,
+        "admitted": 94,
+        "conversion_pct": 28.57,
+        "change_pp": -4.02,
+        "rolling_3m_pct": 29.12
+      },
+      {
+        "month": "2025-08",
+        "leads": 391,
+        "admitted": 112,
+        "conversion_pct": 28.64,
+        "change_pp": 0.07,
+        "rolling_3m_pct": 29.93
+      },
+      {
+        "month": "2025-09",
+        "leads": 362,
+        "admitted": 95,
+        "conversion_pct": 26.24,
+        "change_pp": -2.4,
+        "rolling_3m_pct": 27.82
+      },
+      {
+        "month": "2025-10",
+        "leads": 324,
+        "admitted": 81,
+        "conversion_pct": 25.0,
+        "change_pp": -1.24,
+        "rolling_3m_pct": 26.63
+      },
+      {
+        "month": "2025-11",
+        "leads": 333,
+        "admitted": 101,
+        "conversion_pct": 30.33,
+        "change_pp": 5.33,
+        "rolling_3m_pct": 27.19
+      },
+      {
+        "month": "2025-12",
+        "leads": 338,
+        "admitted": 94,
+        "conversion_pct": 27.81,
+        "change_pp": -2.52,
+        "rolling_3m_pct": 27.71
+      }
+    ],
+    "05_counselling_dropoff": [
+      {
+        "branch": "Branch D",
+        "channel": "Digital",
+        "leads": 749,
+        "contacted": 655,
+        "counselled": 509,
+        "admitted": 162,
+        "contact_to_counsel_loss": 146,
+        "counsel_to_admit_loss": 347,
+        "counselling_conversion_pct": 31.83
+      },
+      {
+        "branch": "Branch B",
+        "channel": "Digital",
+        "leads": 742,
+        "contacted": 649,
+        "counselled": 499,
+        "admitted": 178,
+        "contact_to_counsel_loss": 150,
+        "counsel_to_admit_loss": 321,
+        "counselling_conversion_pct": 35.67
+      },
+      {
+        "branch": "Branch C",
+        "channel": "Digital",
+        "leads": 687,
+        "contacted": 626,
+        "counselled": 479,
+        "admitted": 159,
+        "contact_to_counsel_loss": 147,
+        "counsel_to_admit_loss": 320,
+        "counselling_conversion_pct": 33.19
+      },
+      {
+        "branch": "Branch A",
+        "channel": "Digital",
+        "leads": 749,
+        "contacted": 668,
+        "counselled": 518,
+        "admitted": 203,
+        "contact_to_counsel_loss": 150,
+        "counsel_to_admit_loss": 315,
+        "counselling_conversion_pct": 39.19
+      },
+      {
+        "branch": "Branch C",
+        "channel": "Walk-in",
+        "leads": 433,
+        "contacted": 383,
+        "counselled": 307,
+        "admitted": 147,
+        "contact_to_counsel_loss": 76,
+        "counsel_to_admit_loss": 160,
+        "counselling_conversion_pct": 47.88
+      },
+      {
+        "branch": "Branch D",
+        "channel": "Referral",
+        "leads": 441,
+        "contacted": 384,
+        "counselled": 301,
+        "admitted": 155,
+        "contact_to_counsel_loss": 83,
+        "counsel_to_admit_loss": 146,
+        "counselling_conversion_pct": 51.5
+      },
+      {
+        "branch": "Branch B",
+        "channel": "Referral",
+        "leads": 457,
+        "contacted": 408,
+        "counselled": 303,
+        "admitted": 161,
+        "contact_to_counsel_loss": 105,
+        "counsel_to_admit_loss": 142,
+        "counselling_conversion_pct": 53.14
+      },
+      {
+        "branch": "Branch D",
+        "channel": "Walk-in",
+        "leads": 391,
+        "contacted": 350,
+        "counselled": 261,
+        "admitted": 122,
+        "contact_to_counsel_loss": 89,
+        "counsel_to_admit_loss": 139,
+        "counselling_conversion_pct": 46.74
+      },
+      {
+        "branch": "Branch C",
+        "channel": "Referral",
+        "leads": 428,
+        "contacted": 370,
+        "counselled": 291,
+        "admitted": 155,
+        "contact_to_counsel_loss": 79,
+        "counsel_to_admit_loss": 136,
+        "counselling_conversion_pct": 53.26
+      },
+      {
+        "branch": "Branch C",
+        "channel": "School outreach",
+        "leads": 286,
+        "contacted": 245,
+        "counselled": 189,
+        "admitted": 53,
+        "contact_to_counsel_loss": 56,
+        "counsel_to_admit_loss": 136,
+        "counselling_conversion_pct": 28.04
+      },
+      {
+        "branch": "Branch D",
+        "channel": "School outreach",
+        "leads": 271,
+        "contacted": 241,
+        "counselled": 177,
+        "admitted": 43,
+        "contact_to_counsel_loss": 64,
+        "counsel_to_admit_loss": 134,
+        "counselling_conversion_pct": 24.29
+      },
+      {
+        "branch": "Branch A",
+        "channel": "Walk-in",
+        "leads": 370,
+        "contacted": 323,
+        "counselled": 260,
+        "admitted": 141,
+        "contact_to_counsel_loss": 63,
+        "counsel_to_admit_loss": 119,
+        "counselling_conversion_pct": 54.23
+      },
+      {
+        "branch": "Branch A",
+        "channel": "Referral",
+        "leads": 396,
+        "contacted": 353,
+        "counselled": 268,
+        "admitted": 159,
+        "contact_to_counsel_loss": 85,
+        "counsel_to_admit_loss": 109,
+        "counselling_conversion_pct": 59.33
+      },
+      {
+        "branch": "Branch A",
+        "channel": "School outreach",
+        "leads": 258,
+        "contacted": 225,
+        "counselled": 170,
+        "admitted": 61,
+        "contact_to_counsel_loss": 55,
+        "counsel_to_admit_loss": 109,
+        "counselling_conversion_pct": 35.88
+      },
+      {
+        "branch": "Branch B",
+        "channel": "Walk-in",
+        "leads": 351,
+        "contacted": 313,
+        "counselled": 238,
+        "admitted": 130,
+        "contact_to_counsel_loss": 75,
+        "counsel_to_admit_loss": 108,
+        "counselling_conversion_pct": 54.62
+      },
+      {
+        "branch": "Branch B",
+        "channel": "School outreach",
+        "leads": 219,
+        "contacted": 196,
+        "counselled": 151,
+        "admitted": 53,
+        "contact_to_counsel_loss": 45,
+        "counsel_to_admit_loss": 98,
+        "counselling_conversion_pct": 35.1
+      }
+    ]
+  }
+}

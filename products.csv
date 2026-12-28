@@ -1,0 +1,25 @@
+product_id,product_name,category,list_price,unit_cost
+1,Product 01,Cutting Tools,2133,1244.27
+2,Product 02,Safety Equipment,2978,1548.3
+3,Product 03,Machine Components,2453,1496.69
+4,Product 04,Precision Instruments,2152,1505.4
+5,Product 05,Cutting Tools,1043,578.52
+6,Product 06,Safety Equipment,3264,1792.95
+7,Product 07,Machine Components,2187,1197.72
+8,Product 08,Precision Instruments,3730,2378.88
+9,Product 09,Cutting Tools,1542,1000.45
+10,Product 10,Safety Equipment,1968,1088.18
+11,Product 11,Machine Components,975,689.65
+12,Product 12,Precision Instruments,971,612.03
+13,Product 13,Cutting Tools,1424,764.04
+14,Product 14,Safety Equipment,557,332.18
+15,Product 15,Machine Components,3516,2346.5
+16,Product 16,Precision Instruments,1089,563.07
+17,Product 17,Cutting Tools,605,384.55
+18,Product 18,Safety Equipment,2722,1447.96
+19,Product 19,Machine Components,836,457.23
+20,Product 20,Precision Instruments,1164,652.02
+21,Product 21,Cutting Tools,626,350.75
+22,Product 22,Safety Equipment,2293,1485.12
+23,Product 23,Machine Components,1091,726.87
+24,Product 24,Precision Instruments,3449,2331.88
